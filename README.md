@@ -1,136 +1,165 @@
-<h1 align="center">Hi, I'm Bilisuma Eresso 👋</h1>
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:1E3A8A,100:2563EB&height=210&section=header&text=Bilisuma%20Eresso&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%7C%20PRODUCT%20BUILDER&descAlignY=62&descSize=15"
+    width="100%"
+    alt="Bilisuma Eresso | Full-Stack Engineer and Product Builder"
+  />
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=1E88E5&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;Building+scalable+APIs+%26+AI-first+products;Always+learning%2C+always+shipping." alt="Typing SVG" />
-  </a>
-</p>
+  <p>
+    <strong>I design, build, and ship digital products end to end.</strong><br />
+    From thoughtful user experiences and mobile apps to APIs, data, testing, and deployment.
+  </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bilisumaeresso&label=Profile%20views&color=0D47A1&style=flat" alt="profile views" />
-  <a href="https://github.com/bilisumaeresso?tab=followers">
-    <img src="https://img.shields.io/github/followers/bilisumaeresso?label=Followers&style=social" alt="followers" />
-  </a>
-</p>
+  <p>
+    <a href="https://bilisumaeresso.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/bilisuma-eresso"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:bilisumaere@gmail.com"><img src="https://img.shields.io/badge/Email-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://t.me/devlogs_by_billy"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  </p>
 
-<p align="center">
-  <a href="https://bilisumaeresso.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D47A1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/bilisuma-eresso"><img src="https://img.shields.io/badge/LinkedIn-0D47A1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/bilisumaeresso"><img src="https://img.shields.io/badge/GitHub-0D47A1?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:bilisumaeresso@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D47A1?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <p align="center">
-  <a href="https://t.me/devlogs_by_billy" target="_blank">
-    <img src="https://img.shields.io/badge/Join%20My%20Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
-  </a>
-</p>
-</p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=BilisumaEresso&style=flat&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
+  </p>
+</div>
 
 ---
 
-## 🧭 About Me
+## 👋 A little about me
 
-- 🔭 Full-Stack Developer focused on clean architecture and scalable systems
-- 🛠️ Building production-grade REST APIs and modern, animated frontends
-- 🤖 Exploring **AI-first product design** — recommendation systems, personalization, and intelligent UX
-- ⚡ Strong interest in backend performance, caching, and developer experience
-- 🚧 **Currently building:** something exciting — stay tuned 👀
-- 🌐 Portfolio → [bilisumaeresso.vercel.app](https://bilisumaeresso.vercel.app)
+I'm Bilisuma, a **Full-Stack Engineer** based in Addis Ababa, Ethiopia. I enjoy taking ideas from an early concept to a working product: shaping the experience, designing the system, building the interface and backend, and making sure the result can be tested, deployed, and used.
+
+I work across web, mobile, APIs, databases, and real-time features. I care about the details on both sides of the stack: an interface should feel clear and intuitive, while the system behind it should be reliable, secure, and maintainable.
+
+- **Focus:** Product engineering, full-stack development, and practical software design
+- **Building with:** React, React Native, Node.js, Express, MongoDB, and PostgreSQL
+- **Based in:** Addis Ababa, Ethiopia
+- **Outside the code:** Learning, collaborating, and building products around real local problems
+
+## 🚀 Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌾 OmishGo</h3>
+      <strong>Founder &amp; Product Engineer · 2025–Present</strong>
+      <p>An agriculture marketplace connecting Ethiopian farmers directly with buyers.</p>
+      <ul>
+        <li>Leading product architecture, backend, mobile app, admin web, and deployment.</li>
+        <li>Structured pilot in the Meki / Rift Valley area with the Meki Farmers' Union.</li>
+        <li>Shipped v1.0.0 pilot as an Android APK with PIN login, offline-ready drafts, and a trilingual UI.</li>
+        <li>Monorepo supported by eight Jest/Supertest test suites.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ <a href="https://github.com/BilisumaEresso/lyscn">LayoScan</a></h3>
+      <strong>Multi-tenant restaurant QR ordering</strong>
+      <p>A QR ordering platform for diners and restaurant teams, with live order tracking and a purpose-built management dashboard.</p>
+      <ul>
+        <li>React, Vite, and Tailwind customer and dashboard apps.</li>
+        <li>Node.js, Express, MongoDB, and Socket.IO backend.</li>
+        <li>Automated tenant-isolation tests and a CI pipeline.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 <a href="https://github.com/BilisumaEresso/EduLingua-FrontEnd">EduLingua</a></h3>
+      <strong>Full-Stack Developer · 2025–Present</strong>
+      <p>An AI-powered East African language-learning app with adaptive exercises, pronunciation support, generated lessons, and streak tracking.</p>
+      <ul>
+        <li>React Native and Expo mobile experience.</li>
+        <li>Node.js, Express, and MongoDB backend.</li>
+        <li>Designed with offline use in mind.</li>
+      </ul>
+      <p><a href="https://github.com/BilisumaEresso/EduLingua-BackEnd">Backend repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/BilisumaEresso/stdyhb">StudyHub Bot</a></h3>
+      <strong>Education resource discovery</strong>
+      <p>A Telegram bot that aggregates study resources from 33 Ethiopian university channels, helping students discover learning materials.</p>
+    </td>
+  </tr>
+</table>
+
+### 🌱 Client work
+
+- **[Meki Batu Union](https://mekibatuunion.org)** — Built and shipped the cooperative's public website. The union represents 135 primary cooperatives and 8,089 member farmers.
+- **RE Construction** — Delivered a business website and CMS, including JWT authentication and Cloudinary media handling.
+- **Cooperative websites and client platforms** — Built another farmer-cooperative website, developed a React Native app prototype, and contributed API and database improvements to an existing platform.
+
+## 🧩 What I work with
+
+I choose tools based on the product and the problem. These are technologies I've used across my projects and client work.
+
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript- F7DF1E?style=flat-square&logo=javascript&logoColor=323330) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Web & interface engineering**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**Mobile**  
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+**Backend & real-time systems**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Telegraf](https://img.shields.io/badge/Telegraf-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
+
+**Data, payments & quality**  
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Supertest](https://img.shields.io/badge/Supertest-64748B?style=flat-square) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Chapa](https://img.shields.io/badge/Chapa-0F766E?style=flat-square)
+
+**Cloud & tools**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=111827) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🛠️ How I approach building software
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 / Design the whole experience</h3>
+      Think through user journeys, interface structure, responsive behavior, and the system that supports the experience. Make the product understandable before making it complicated.
+    </td>
+    <td width="33%" valign="top">
+      <h3>02 / Build for real use</h3>
+      Develop across the client, API, and data layers. Consider authentication, permissions, offline behavior, real-time updates, and deployment constraints.
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 / Test beyond the happy path</h3>
+      Test meaningful workflows such as tenant isolation, authentication, orders, and admin actions. Document deployment and security practices, not just code.
+    </td>
+  </tr>
+</table>
+
+## 🎓 Experience & education
+
+<details>
+  <summary><strong>Professional experience</strong></summary>
+
+  **OmishGo — Founder & Product Engineer** · 2025–Present  
+  Sole technical founder of an agriculture marketplace. Responsible for product, architecture, backend, mobile app, admin panel, and deployment; currently running a structured pilot with the Meki Farmers' Union.
+
+  **EduLingua — Full-Stack Developer** · 2025–Present  
+  Building an AI-powered language-learning app with a React Native / Expo client and Node.js backend.
+
+  **Private Clients — Freelance / Contract Engineer** · 2024–Present  
+  Delivered business and cooperative websites, a CMS, a React Native prototype, and backend/API and database improvements.
+</details>
+
+**B.Sc. Information Systems** — Addis Ababa University · Expected June 2027  
+**MERN Stack Certification** — Udemy · October 2025  
+**Languages:** Amharic (native), Afaan Oromoo (native), English (professional)
+
+## 📊 GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BilisumaEresso&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BilisumaEresso&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Most used languages" />
+</div>
 
 ---
 
-## 🧰 Tech Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-0D47A1?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React%20Native-0D47A1?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D47A1?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D47A1?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-0D47A1?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0D47A1?style=for-the-badge&logo=framer&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-0D47A1?style=for-the-badge&logo=node.js&logoColor=8CC84B)
-![Express](https://img.shields.io/badge/Express-0D47A1?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0D47A1?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-0D47A1?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-**Database**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-0D47A1?style=for-the-badge&logo=mongodb&logoColor=4DB33D)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D47A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-0D47A1?style=for-the-badge&logo=mongoose&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-0D47A1?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D47A1?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0D47A1?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Postman](https://img.shields.io/badge/Postman-0D47A1?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Vercel](https://img.shields.io/badge/Vercel-0D47A1?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0D47A1?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-
----
-
-## 🚀 Featured Projects
-
-### 🌍 EduLingua — AI-Powered East African Language Learning
-A web platform that uses AI to teach East African languages through interactive, adaptive lessons.
-
-🔗 [Frontend](https://github.com/BilisumaEresso/EduLingua-FrontEnd) · [Backend](https://github.com/BilisumaEresso/EduLingua-BackEnd)
-
----
-
-### 🛒 BITIFY — AI-First E-Commerce
-An e-commerce platform with personalized AI product recommendations, global trend analysis, and data-driven insights for sellers.
-
-🔗 [Frontend](https://github.com/BilisumaEresso/ecommerce-frontend) · [Backend](https://github.com/BilisumaEresso/ecommerce-backend)
-
----
-
-### ✍️ Bilisa Blog — Full-Stack Blogging Platform
-A complete blog application with authentication, rich content management, and a clean reading experience.
-
-🔗 [Live](https://bilisa-blog.vercel.app/) · [Frontend](https://github.com/BilisumaEresso/react-blog-app) · [REST API](https://github.com/BilisumaEresso/blog-rest-api)
-
----
-
-### 🕵️ OmishGo — Coming Soon
-Something exciting is in the works. Stay tuned. 👉👉
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bilisumaeresso&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a1929&title_color=1E88E5&icon_color=1E88E5&text_color=ffffff" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilisumaeresso&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a1929&title_color=1E88E5&text_color=ffffff" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bilisumaeresso&theme=tokyonight&hide_border=true&background=0a1929&ring=1E88E5&fire=1E88E5&currStreakLabel=1E88E5" />
-</p>
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bilisumaeresso&theme=tokyo-night&hide_border=true&bg_color=0a1929&color=1E88E5&line=1E88E5&point=ffffff" />
-</p>
-
----
-
-## 🧠 Engineering Mindset
-
-```javascript
-const bilisuma = {
-  role: "Full-Stack Developer",
-  stack: ["React", "Node.js", "Express", "MongoDB", "PostgreSQL"],
-  focus: "Scalable backend systems & AI-first products",
-  currentlyBuilding: "Stealth project 🤫",
-  philosophy: "Consistency beats intensity."
-};
-```
-
----
-
-<p align="center"><i>“Consistency beats intensity.”</i></p>
+<div align="center">
+  <strong>Have a product idea, a challenging problem, or an opportunity to collaborate?</strong>
+  <br />
+  <a href="mailto:bilisumaere@gmail.com">Let's talk</a> · <a href="https://bilisumaeresso.vercel.app">Explore my work</a>
+  <br /><br />
+  <sub>Thoughtful design. Solid engineering. Useful products.</sub>
+</div>
